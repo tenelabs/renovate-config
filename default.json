@@ -13,7 +13,7 @@
     ":semanticCommits",
     ":dependencyDashboard",
     ":disableRateLimiting",
-    "helpers:pinGitHubActionDigests",
+    "helpers:pinGitHubActionDigestsToSemver",
     ":configMigration",
     ":disablePeerDependencies",
     "abandonments:recommended",
